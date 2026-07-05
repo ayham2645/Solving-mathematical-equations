@@ -1,0 +1,10 @@
+*.class
+target/
+build/
+.gradle/
+.idea/
+*.iml
+out/
+bin/
+.vscode/
+nbproject/private/
