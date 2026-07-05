@@ -1,0 +1,70 @@
+# Git Commands Used in This Project
+
+## Initial Setup
+
+```bash
+# Go to the project folder
+cd "path/to/project"
+
+# Initialize a new git repository
+git init
+
+# Add all files to staging
+git add .
+
+# Check the status of staged files
+git status
+
+# Commit the staged files
+git commit -m "Initial commit: Math Equation Solver project"
+
+# Rename the default branch to main
+git branch -M main
+```
+
+## Connecting to GitHub
+
+```bash
+# Add the remote repository (replace with your own repo URL)
+git remote add origin https://github.com/ayham2645/Solving-mathematical-equations.git
+
+# Check the configured remote
+git remote -v
+
+# Push the code to GitHub for the first time
+git push -u origin main
+```
+
+## Everyday Workflow (after making changes)
+
+```bash
+# Stage the changed files
+git add .
+
+# Commit with a description of what changed
+git commit -m "وصف التعديل"
+
+# Push to GitHub
+git push
+```
+
+## Useful / Troubleshooting Commands
+
+```bash
+# Undo a `git add` (unstage files without deleting them)
+git reset
+
+# Remove a wrong remote
+git remote remove origin
+
+# Fix long file path issues on Windows
+git config --global core.longpaths true
+
+# Silence CRLF/LF line-ending warnings
+git config --global core.autocrlf true
+```
+
+## Notes
+
+- `.gitignore` was used to exclude files/folders that shouldn't be tracked,
+  such as build output, IDE settings, and compiled classes:
